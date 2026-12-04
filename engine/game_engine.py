@@ -22,6 +22,8 @@ def show_ending(state) -> None:
     print(f"  {title}")
     print("=" * 62)
     print(text)
+    if state.scene == "end_caught":
+        return
     print(f"\n  Finished in {state.moves} moves with {state.minutes_left} minutes to spare.")
 
 
