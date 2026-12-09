@@ -4,12 +4,11 @@ A text-based adventure game in Python for CYSE 130. You fell asleep in the engin
 
 ## Team
 
-- TODO name 1
-- TODO name 2
-- TODO name 3
-- TODO name 4
-- TODO name 5
-- TODO name 6
+- Abdulrahman Al Jabir
+- Manas Chovatia
+- Akar Jwanmery
+- Leandro Murillo
+- Achuta Tanniru
 
 ## How to run
 
