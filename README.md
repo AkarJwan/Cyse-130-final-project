@@ -53,4 +53,3 @@ Basement Lab (start, lockdown alarm), Main Hallway, Vending Alcove, Server Room 
 
 - Input validation: every prompt goes through `ask_choice()` or `ask_int()` in `security/security.py`. Bad input (letters, blanks, wrong numbers) just asks again, so the game doesn't crash.
 - Save/load: saving writes `savegame.json` with a SHA-256 hash of the data. Loading recomputes the hash, and if someone edited the file it says it was tampered with and starts a new game. Try changing your stamina in the file and loading it.
-  this file ws done
