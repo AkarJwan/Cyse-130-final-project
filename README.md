@@ -3,7 +3,7 @@
 CYSE 130 final project. You fell asleep in the engineering basement during finals, a bad security update locked the building, and campus police are coming. Get out before they show up.
 
 **Team:** Abdulrahman Al Jabir, Manas Chovatia, Akar Jwanmery, Leandro Murillo, Achuta Tanniru
-These are the things I'm writing right now. I hope this works. If it does, that's great; if not, ask what to do then.
+
 ## How to run
 
 ```
