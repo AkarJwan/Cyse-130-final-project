@@ -1,4 +1,4 @@
-# Locked In: Finals Week   These are the things I'm writing right now. I hope this works. If it does, that's great; if not, ask what to do then.
+# Locked In: Finals Week  
 
 CYSE 130 final project. You fell asleep in the engineering basement during finals, a bad security update locked the building, and campus police are coming. Get out before they show up.
 
