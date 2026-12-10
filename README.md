@@ -1,4 +1,4 @@
-# Locked In: Finals Week
+# Locked In: Finals Week   These are the things I'm writing right now. I hope this works. If it does, that's great; if not, ask what to do then.
 
 CYSE 130 final project. You fell asleep in the engineering basement during finals, a bad security update locked the building, and campus police are coming. Get out before they show up.
 
@@ -53,4 +53,3 @@ Basement Lab (start, lockdown alarm), Main Hallway, Vending Alcove, Server Room 
 
 - Input validation: every prompt goes through `ask_choice()` or `ask_int()` in `security/security.py`. Bad input (letters, blanks, wrong numbers) just asks again, so the game doesn't crash.
 - Save/load: saving writes `savegame.json` with a SHA-256 hash of the data. Loading recomputes the hash, and if someone edited the file it says it was tampered with and starts a new game. Try changing your stamina in the file and loading it.
-  These are the things I'm writing right now. I hope this works. If it does, that's great; if not, ask what to do then.
