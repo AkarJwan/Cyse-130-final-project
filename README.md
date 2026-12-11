@@ -10,7 +10,7 @@ CYSE 130 final project. You fell asleep in the engineering basement during final
 python main.py
 ```
 
-Needs Python 3.10+. Type the number of an option and hit Enter. Moving or doing stuff in a room costs a minute on the police timer, and you get sleepier as you go.
+Needs Python 3.10+. Type the number of an option and hit Enter. Moving or doing stuff in a room costs a minute on the police timer, and you get sleepier as you go. 
 
 ## Story paths
 
